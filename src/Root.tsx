@@ -53,13 +53,14 @@ export const RemotionRoot: React.FC = () => {
       />
 
     <Composition
-  id="Limbangan"
+  id="limbangan"
   component={limbangan}
   durationInFrames={2700}
   fps={30}
   width={1080}
   height={1920}
 />
+    </>
   );
 };
 
