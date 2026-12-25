@@ -24,7 +24,7 @@ import {ALL_FORMATS, Input, UrlSource} from 'mediabunny';
 const {fontFamily: SANS} = loadInter('normal', {weights: ['500', '600', '700', '800', '900'], subsets: ['latin']});
 const {fontFamily: MONO} = loadMono('normal', {weights: ['500', '700'], subsets: ['latin']});
 
-const AUDIO = 'malangbong.mp4';
+const AUDIO = 'malangbong.wav';
 const SFX = true;
 const FPS = 30;
 const BG = '#07090f', ACC = '#4be8ff', CYAN = '#4be8ff', RED = '#ff4d5e', T1 = '#f2f4fa',
