@@ -27,7 +27,7 @@ import {ALL_FORMATS, Input, UrlSource} from 'mediabunny';
 const {fontFamily: SANS} = loadInter('normal', {weights: ['500', '600', '700', '800', '900'], subsets: ['latin']});
 const {fontFamily: MONO} = loadMono('normal', {weights: ['500', '700'], subsets: ['latin']});
 
-const AUDIO = 'kimbangn.mp3';
+const AUDIO = 'kimbangn.wav';
 const SFX = true;
 const FPS = 30;
 const BG = '#07090f', ACC = '#8b7cff', CYAN = '#50e1ff', RED = '#ff4d5e', T1 = '#f2f4fa',
