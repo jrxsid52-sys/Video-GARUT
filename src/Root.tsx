@@ -52,10 +52,7 @@ export const RemotionRoot: React.FC = () => {
         }}
       />
 
-    </>
-  );
-};
-<Composition
+    <Composition
   id="Limbangan"
   component={Limbangan}
   durationInFrames={2700}
@@ -63,3 +60,6 @@ export const RemotionRoot: React.FC = () => {
   width={1080}
   height={1920}
 />
+  );
+};
+
