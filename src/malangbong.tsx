@@ -6,7 +6,7 @@
  *   cd malangbong-video && npm install
  *   npx remotion add @remotion/media @remotion/google-fonts mediabunny
  *   Salin file ini ke  src/Malangbong.tsx
- *   Salin video lama   public/malangbong.mp4   (dipakai untuk suara dan 2 foto)
+ *   Salin video lama   public/malangbong.wav   (dipakai untuk suara dan 2 foto)
  *
  * RENDER
  *   npx remotion render src/Malangbong.tsx Malangbong out/malangbong-baru.mp4
@@ -641,4 +641,3 @@ const Root: React.FC = () => (
   />
 );
 
-registerRoot(Root);
