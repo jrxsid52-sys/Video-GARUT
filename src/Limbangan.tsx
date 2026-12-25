@@ -591,14 +591,3 @@ export const Limbangan: React.FC = () => {
   );
 };
 
-const Root: React.FC = () => (
-  <Composition
-    id="Limbangan" component={Limbangan} width={1080} height={1920} fps={FPS} durationInFrames={153 * FPS}
-    calculateMetadata={async () => {
-      const input = new Input({formats: ALL_FORMATS, source: new UrlSource(staticFile(AUDIO))});
-      return {durationInFrames: Math.ceil((await input.computeDuration()) * FPS)};
-    }}
-  />
-);
-
-registerRoot(Root);
