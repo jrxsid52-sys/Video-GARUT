@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@main
       - uses: actions/setup-node@main
-      - run: npm i
+            - run: npm i @remotion/google-fonts @remotion/media mediabunny
       - run: npx remotion render limbangan out/video.mp4
       - uses: actions/upload-artifact@v4
         with:
