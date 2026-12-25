@@ -2,7 +2,7 @@ import { Composition, Folder } from "remotion";
 import { HelloWorld } from "./HelloWorld";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
-import {limbangan} from './limbangan';
+import {Limbangan} from './limbangan';
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -54,8 +54,8 @@ export const RemotionRoot: React.FC = () => {
 
     <Composition
   id="limbangan"
-  component={limbangan}
-  durationInFrames={2700}
+  component={Limbangan}
+  durationInFrames={4590}
   fps={30}
   width={1080}
   height={1920}
